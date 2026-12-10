@@ -1,0 +1,19 @@
+# build output
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Provenance artifacts written by the benchmarks (pretty/minified JSON, JSON Lines, PROV-JSON, gzip).
+# A full run produces about 6 GB, so they are not committed...
+**/artifacts/*
+*.json
+*.jsonl
+
+# ...except the folded gzip CPG of the reported comparison run, kept as replayable proof of execution (23 MB)
+!results-1.2.0/artifacts/compprov-folded-gzip.json.gz
+
+# default output folder of a new run (the reported run is in results-1.2.0/)
+results/
